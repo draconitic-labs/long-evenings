@@ -4,19 +4,23 @@ Draconitic Labs, https://draconitic.com
 Open the file called Long Evenings in any web browser. Nothing on this disc
 needs the internet. You may copy it and give it away.
 
-The programs, the seven moving pictures and the puzzles are by Draconitic Labs
+The programs, the six moving pictures and the puzzles are by Draconitic Labs
 and Flintglade.
 
 The moving pictures
-  One function in The Gilded Crown and Where It Fell is from "Hash without
-  Sine" by David Hoskins, under the MIT License. The tone curve is Krzysztof
-  Narkowicz's, the fine noise Jorge Jimenez's, and some random numbers follow
-  Melissa O'Neill's PCG. inside/programs/scenes/licenses.txt has the notices.
+  One function in Where It Fell is from "Hash without Sine" by David Hoskins,
+  under the MIT License. The tone curve is Krzysztof Narkowicz's, the fine
+  noise Jorge Jimenez's, and some random numbers follow Melissa O'Neill's PCG.
+  inside/programs/scenes/licenses.txt has the notices.
 
 Pantheon
   Code: MIT, https://github.com/draconitic-labs/pantheon
   Its stars, galaxies and maps come from other people, each named inside
   Pantheon under the round "i" button, with their terms.
+
+Revelatio Noetica
+  Code: MIT, https://github.com/draconitic-labs/revelatio-noetica
+  Pictures: CC BY 4.0
 
 Libraries inside the puzzles, Ripple Tank and Three People, all under the MIT
 License (inside/licenses.txt)
@@ -24,4 +28,4 @@ License (inside/licenses.txt)
 
 Typefaces, under the SIL Open Font License 1.1 (inside/typefaces.txt)
   Ysabeau, Public Sans, JetBrains Mono, Archivo, Gloock, Spectral,
-  Cormorant Garamond, Chivo; and Ultra, under the Apache License 2.0
+  Cormorant Garamond, Inter, Chivo; and Ultra, under the Apache License 2.0
